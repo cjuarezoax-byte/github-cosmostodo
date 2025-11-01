@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini To-Do • Cosmos DB + Azure Functions</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="container">
+    <h1>✅ Mini To-Do</h1>
+    <nav id="auth-bar">
+      <div id="ident">
+        <input id="user-id" type="email" placeholder="tu@correo.com (solo demo)" />
+        <button id="btn-setid">Usar</button>
+      </div>
+      <div id="who" class="hidden">
+        <span>Usando: <strong id="whoami"></strong></span>
+        <button id="btn-clearid">Cambiar</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="new-task" class="card hidden">
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Escribe una nueva tarea…" required />
+        <button type="submit">Agregar</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <label>
+          <input type="checkbox" id="show-done" checked />
+          Mostrar completadas
+        </label>
+        <button id="btn-refresh" title="Actualizar">↻</button>
+      </div>
+      <ul id="task-list" class="tasks"></ul>
+      <template id="task-item-tpl">
+        <li class="task">
+          <label class="task-main">
+            <input type="checkbox" class="task-check" />
+            <span class="task-title"></span>
+          </label>
+          <div class="task-meta">
+            <time class="task-date"></time>
+            <button class="task-delete" title="Eliminar">🗑️</button>
+          </div>
+        </li>
+      </template>
+    </section>
+  </main>
+
+  <footer class="container muted">
+    <p>
+      Demo sin auth real. Para producción usa Entra ID / Static Web Apps Auth & funciones protegidas.
+    </p>
+  </footer>
+</body>
+</html>

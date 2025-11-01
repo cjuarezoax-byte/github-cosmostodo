@@ -1,0 +1,28 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif}
+:root{--bg:#0b1220;--card:#111a2b;--muted:#93a1b1;--text:#e5e7eb;--accent:#4f46e5;--accent-2:#22c55e;--danger:#ef4444}
+body{background:linear-gradient(180deg,#0b1220,#0c1322 60%,#0b1220);color:var(--text);min-height:100vh}
+.container{max-width:720px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between}
+h1{font-weight:800;letter-spacing:.3px}
+#auth-bar{display:flex;gap:8px;align-items:center}
+#auth-bar input{padding:8px 10px;border:1px solid #1f2937;border-radius:10px;background:#0f172a;color:var(--text)}
+#auth-bar button{padding:8px 12px;border:none;border-radius:10px;background:var(--accent);color:white;cursor:pointer}
+#auth-bar button:hover{filter:brightness(1.1)}
+.hidden{display:none}
+.card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:14px;margin-top:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.toolbar label{display:flex;gap:6px;align-items:center;color:var(--muted)}
+#task-form{display:flex;gap:8px}
+#task-input{flex:1;padding:12px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:var(--text)}
+#task-form button{padding:12px 16px;border-radius:12px;border:none;background:var(--accent-2);color:#04120a;cursor:pointer;font-weight:700}
+.tasks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.task{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid #1f2937;border-radius:12px;background:#0f172a}
+.task-main{display:flex;gap:10px;align-items:center}
+.task-title{font-weight:500}
+.task input[type=checkbox]{width:18px;height:18px}
+.task.done .task-title{text-decoration:line-through;opacity:.6}
+.task-meta{display:flex;align-items:center;gap:10px}
+.task-delete{border:none;background:transparent;color:var(--danger);cursor:pointer;font-size:18px;border-radius:8px;padding:6px}
+.task-delete:hover{filter:brightness(1.2)}
+.muted{color:var(--muted)}
+a{color:#a5b4fc}

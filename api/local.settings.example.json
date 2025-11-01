@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "COSMOS_DB_ENDPOINT": "https://YOUR-ACCOUNT.documents.azure.com:443/",
+    "COSMOS_DB_KEY": "YOUR-COSMOS-KEY",
+    "COSMOS_DB_DATABASE": "todo",
+    "COSMOS_DB_CONTAINER": "tasks"
+  }
+}
